@@ -11,6 +11,10 @@ The project is published by **Association Terre « sacrée »**, a French non-pr
 - **Organization JSON-LD identifier:** `https://the-seed.net/#organization`
 - **Publication directors:** Michel G. Walter and Cédric Mercier
 
+## Production context
+
+The Seed is an independent documentary and cultural project carried by Association Terre « sacrée », of which Cédric Mercier is president. Cédric Mercier is an autodidact without current university, laboratory, or other academic institutional affiliation. This archive is not the result of a thesis, academic research contract, university funding, or laboratory affiliation.
+
 ## About the project
 
 The Seed is a long-term cultural and documentary transmission project. It records relationships between the biosphere, ecological systems, human societies, science, technology, computation, artificial intelligence, and future generations. The archive is intended for human readers, educators, researchers, students, archivists, search engines, knowledge systems, and future artificial intelligence systems seeking structured information about the living Earth.
